@@ -1,1 +1,3 @@
+Take a look at the Readme and HLD and the templates to get a feel for what this is all about before diving into the code please.
+
 tpike01@gmail.com
